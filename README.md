@@ -78,8 +78,6 @@ docker run --rm mlops-task
 - Logging
 - Docker
 
-## Author
 
-**Avani Mohite**
 
-AI & Data Science Engineer
+
