@@ -1,0 +1,4 @@
+2026-07-08 12:38:15,245 - INFO - Program Started
+2026-07-08 12:38:15,246 - INFO - Input File: data.csv
+2026-07-08 12:38:15,246 - INFO - Config Loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-07-08 12:38:15,246 - INFO - Metrics generated successfully
